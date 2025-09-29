@@ -6,8 +6,7 @@
 
 ## How to Run
 ```bash
-cd code
-python3 process_management.py
+
 ```
 
 ## Tasks Completed
