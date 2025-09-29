@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 import os
 import time
 import subprocess
@@ -52,8 +51,7 @@ def task3_zombie_orphan():
         print("Zombie cleaned up!")
     
     print("\nCreating an ORPHAN process...")
-    # For orphan process, we'll just explain it without actually creating one
-    # to avoid the program termination issue
+    
     print("Orphan Process: Child continues after parent exits")
     print("Parent PID becomes 1 (init process)")
     print("This is demonstrated conceptually to avoid program termination")
@@ -104,7 +102,6 @@ def main():
     print("OS Lab Assignment 1 - Process Management")
     print("Running all tasks automatically...")
     
-    # Force flush output for better redirection
     sys.stdout.flush()
     
     task1_create_processes()
